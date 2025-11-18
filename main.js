@@ -1,0 +1,1 @@
+window.onload=function(){const p=new URLSearchParams(location.search);let o='';p.forEach((v,k)=>o+=k+': '+v+'<br>');let r=document.getElementById('resultado');if(r) r.innerHTML=o;}
